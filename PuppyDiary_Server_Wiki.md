@@ -14,4 +14,4 @@ Welcome to the PuppyDiary_Server wiki!
 
 📌 [내 강아지 사진 등록](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EA%B0%95%EC%95%84%EC%A7%80-%EC%82%AC%EC%A7%84-%EC%97%85%EB%A1%9C%EB%93%9C)
 
-📌 [내 강아지 정보 페이지 조회] (https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EB%82%B4-%EA%B0%95%EC%95%84%EC%A7%80-%ED%8E%98%EC%9D%B4%EC%A7%80)
+📌 [내 강아지 정보 페이지 조회](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EB%82%B4-%EA%B0%95%EC%95%84%EC%A7%80-%ED%8E%98%EC%9D%B4%EC%A7%80)
