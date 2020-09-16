@@ -1,0 +1,17 @@
+Welcome to the PuppyDiary_Server wiki!
+
+📌 [로그인](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+
+📌 [회원가입](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
+
+📌 [이메일 중복 확인](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%A4%91%EB%B3%B5%ED%99%95%EC%9D%B8)
+
+📌 [비밀번호 찾기](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%B0%BE%EA%B8%B0)
+
+📌 [비밀번호 업데이트](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EC%83%88-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%84%A4%EC%A0%95)
+
+📌 [내 강아지 정보 페이지 등록 / 업데이트](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EB%82%B4-%EA%B0%95%EC%95%84%EC%A7%80-%EC%A0%95%EB%B3%B4-%EB%93%B1%EB%A1%9D--%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
+
+📌 [내 강아지 사진 등록](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EA%B0%95%EC%95%84%EC%A7%80-%EC%82%AC%EC%A7%84-%EC%97%85%EB%A1%9C%EB%93%9C)
+
+📌 [내 강아지 정보 페이지 조회] (https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EB%82%B4-%EA%B0%95%EC%95%84%EC%A7%80-%ED%8E%98%EC%9D%B4%EC%A7%80)
