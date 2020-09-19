@@ -8,7 +8,7 @@
 
 | android |
 | ------- |
-|<img width="300" alt="android_bookstore_recommend" src="">|
+|<img width="300" alt="android_bookstore_recommend" src="https://user-images.githubusercontent.com/45225513/93688603-f6a88600-fb01-11ea-8dad-0e327c9fbcd0.png">|
 ## Request Body
 
 ```json
