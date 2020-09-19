@@ -37,3 +37,11 @@ Welcome to the PuppyDiary_Server wiki!
 📌 [kg 조회](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/kg-%EC%A1%B0%ED%9A%8C)
 
 📌 [kg 수정, 업데이트](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/kg-%EC%88%98%EC%A0%95,-%EB%93%B1%EB%A1%9D)
+
+
+
+✔️ KG ✔️
+
+📌 [가계부 조회](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EA%B0%80%EA%B3%84%EB%B6%80-%EC%A1%B0%ED%9A%8C)
+
+📌 [가계부 업데이트](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EA%B0%80%EA%B3%84%EB%B6%80-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
