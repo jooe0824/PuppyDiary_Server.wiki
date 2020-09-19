@@ -40,9 +40,9 @@
     "message": "kg 업데이트 성공",
     "data": [
         {
-            "kgIdx": 1,
-            "userIdx": 30,
-            "year": 2020,
+            "kgIdx": 8,
+            "userIdx": 31,
+            "year": 2018,
             "jan": 0,
             "feb": 0,
             "mar": 0,
@@ -55,12 +55,12 @@
             "oct": 0,
             "nov": 0,
             "dec": 0,
-            "month": 9,
+            "month": 5,
             "kg": 3.5
         },
         {
-            "kgIdx": 2,
-            "userIdx": 30,
+            "kgIdx": 9,
+            "userIdx": 31,
             "year": 2020,
             "jan": 0,
             "feb": 0,
@@ -74,13 +74,13 @@
             "oct": 0,
             "nov": 0,
             "dec": 0,
-            "month": 9,
+            "month": 3,
             "kg": 3.5
         },
         {
-            "kgIdx": 3,
-            "userIdx": 30,
-            "year": 2020,
+            "kgIdx": 10,
+            "userIdx": 31,
+            "year": 2019,
             "jan": 0,
             "feb": 0,
             "mar": 0,
@@ -93,13 +93,13 @@
             "oct": 0,
             "nov": 0,
             "dec": 0,
-            "month": 9,
+            "month": 4,
             "kg": 3.5
         },
         {
-            "kgIdx": 4,
-            "userIdx": 30,
-            "year": 2020,
+            "kgIdx": 11,
+            "userIdx": 31,
+            "year": 2019,
             "jan": 0,
             "feb": 0,
             "mar": 0,
@@ -112,12 +112,11 @@
             "oct": 0,
             "nov": 0,
             "dec": 0,
-            "month": 9,
+            "month": 12,
             "kg": 3.5
         }
     ]
-}
-```
+}```
 
 < Fail >
 
