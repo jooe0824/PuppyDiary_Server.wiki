@@ -50,4 +50,4 @@ Welcome to the PuppyDiary_Server wiki!
 
 📌 [가계부 수정] (https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EA%B0%80%EA%B3%84%EB%B6%80-%EC%88%98%EC%A0%95)
 
-📌 [가계부 idx 체크] () 
+📌 [가계부 idx 체크] (https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EA%B0%80%EA%B3%84%EB%B6%80-idx-%EC%B2%B4%ED%81%AC) 
