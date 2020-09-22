@@ -48,6 +48,6 @@ Welcome to the PuppyDiary_Server wiki!
 
 📌 [가계부 삭제] (https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EA%B0%80%EA%B3%84%EB%B6%80-%EC%82%AD%EC%A0%9C) 
 
-📌 [가계부 수정] ()
+📌 [가계부 수정] (https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EA%B0%80%EA%B3%84%EB%B6%80-%EC%88%98%EC%A0%95)
 
 📌 [가계부 idx 체크] () 
