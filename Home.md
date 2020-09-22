@@ -46,8 +46,8 @@ Welcome to the PuppyDiary_Server wiki!
 
 📌 [가계부 추가](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EA%B0%80%EA%B3%84%EB%B6%80-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
 
-📌 [가계부 삭제] (https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EA%B0%80%EA%B3%84%EB%B6%80-%EC%82%AD%EC%A0%9C) 
+📌 [가계부 삭제](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EA%B0%80%EA%B3%84%EB%B6%80-%EC%82%AD%EC%A0%9C) 
 
-📌 [가계부 수정] (https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EA%B0%80%EA%B3%84%EB%B6%80-%EC%88%98%EC%A0%95)
+📌 [가계부 수정](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EA%B0%80%EA%B3%84%EB%B6%80-%EC%88%98%EC%A0%95)
 
-📌 [가계부 idx 체크] (https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EA%B0%80%EA%B3%84%EB%B6%80-idx-%EC%B2%B4%ED%81%AC) 
+📌 [가계부 idx 체크](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EA%B0%80%EA%B3%84%EB%B6%80-idx-%EC%B2%B4%ED%81%AC) 
