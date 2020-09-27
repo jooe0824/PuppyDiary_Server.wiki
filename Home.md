@@ -38,7 +38,7 @@ Welcome to the PuppyDiary_Server wiki!
 
 📌 [kg 수정, 업데이트](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/kg-%EC%88%98%EC%A0%95,-%EB%93%B1%EB%A1%9D)
 
-
+📌 [kg 삭제](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/kg-%EC%82%AD%EC%A0%9C)
 
 ✔️ 가계부 ✔️
 
