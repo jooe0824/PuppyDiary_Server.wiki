@@ -16,7 +16,7 @@ Welcome to the PuppyDiary_Server wiki!
 
 📌 [내 강아지 정보 페이지 조회](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EB%82%B4-%EA%B0%95%EC%95%84%EC%A7%80-%ED%8E%98%EC%9D%B4%EC%A7%80)
 
-
+📌 [내 강아지 정보 페이지 이메일 가져오기](
 
 ✔️ 달력 ✔️
 
@@ -39,6 +39,8 @@ Welcome to the PuppyDiary_Server wiki!
 📌 [kg 수정, 업데이트](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/kg-%EC%88%98%EC%A0%95,-%EB%93%B1%EB%A1%9D)
 
 📌 [kg 삭제](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/kg-%EC%82%AD%EC%A0%9C)
+
+📌 [kg 조회](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/kg-%EC%A1%B0%ED%9A%8C)
 
 ✔️ 가계부 ✔️
 
