@@ -16,7 +16,7 @@ Welcome to the PuppyDiary_Server wiki!
 
 📌 [내 강아지 정보 페이지 조회](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EB%82%B4-%EA%B0%95%EC%95%84%EC%A7%80-%ED%8E%98%EC%9D%B4%EC%A7%80)
 
-📌 [내 강아지 정보 페이지 이메일 가져오기](
+📌 [내 강아지 정보 페이지 이메일 가져오기](https://github.com/SeolJuneYoung/PuppyDiary_Server/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
 
 ✔️ 달력 ✔️
 
